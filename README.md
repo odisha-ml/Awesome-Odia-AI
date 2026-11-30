@@ -70,6 +70,7 @@ Curated list of all AI related resources in Odia Language.
 - Naamapadam: Training and evaluation datasets for named entity recognition in multiple Indian language. [[paper](https://arxiv.org/abs/2212.10168)][[huggingface](https://huggingface.co/datasets/ai4bharat/naamapadam)][[web](https://ai4bharat.iitm.ac.in/areas/llm)]  
 - IndicCorp v2: he largest collection of texts for Indic languages consisting of 20.9 billion tokens of which 14.4B tokens correspond to 23 Indic languages and 6.5B tokens of Indian English content curated from Indian websites. [[paper](https://arxiv.org/abs/2212.05409)][[code](https://github.com/AI4Bharat/IndicBERT/tree/main?tab=readme-ov-file#indiccorp-v2)]  
 - L3Cube-IndicSQuAD (Odia): A meticulously engineered, 118,000+ sample extractive Question Answering dataset. [[dataset](https://huggingface.co/datasets/l3cube-pune/indic-squad)]
+- [Odia ConvFill Bilingual](https://huggingface.co/datasets/sam2ai/odia-convfill-bilingual) : Bilingual conversational dataset of Odia user utterances and responses combined with English knowledge chunks. It has 7,562 train rows, 455 validation rows and 426 test rows (CC-BY-SA-4.0). The Odia turns come from sam2ai/odia-convfill. The English chunks come from zenglhardt/convfill-dataset. The card says the synthetic data may contain factual or translation errors.
 
   
 #### Language Model
