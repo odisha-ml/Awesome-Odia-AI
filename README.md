@@ -137,7 +137,7 @@ Curated list of all AI related resources in Odia Language.
 ### Benchmarking Set
 - [Airavata Evaluation Suite](https://huggingface.co/collections/ai4bharat/airavata-evaluation-suite-65b13b7b68165de71ba0b333): A collection of benchmarks used for evaluation of Airavata, a Hindi instruction-tuned model on top of Sarvam's OpenHathi base model.
 - [Indic LLM Benchmark](https://huggingface.co/Indic-Benchmark): A collection of LLM benchmark data in Gujurati, Nepali, Malayalam, Hindi, Telugu, Marathi, Kannada, Bengali.
-- [MILU: Multi-task Indic Language Understanding](https://github.com/AI4Bharat/MILU): A comprehensive, culturally grounded evaluation framework featuring 4,525 highly verified Odia questions spanning 41 distinct domains.
+- [MILU: Multi-task Indic Language Understanding](https://github.com/AI4Bharat/MILU): A comprehensive, culturally grounded evaluation framework featuring 4,525 Odia questions spanning 8 domains and 41 subjects, of which 3,100 are translated. [[paper](https://arxiv.org/abs/2411.02538)]
 - [Odia-ARC](https://huggingface.co/datasets/tripathysagar/odia-arc) : Translated ARC (AI2 Reasoning Challenge) benchmark for Odia (197+ downloads).
 - [Odia-GSM8K](https://huggingface.co/datasets/tripathysagar/odia-gsm8k) : Translated GSM8K math reasoning benchmark for Odia (153+ downloads).
 - [Odia-TruthfulQA](https://huggingface.co/datasets/tripathysagar/odia-truthfulqa) : Translated TruthfulQA benchmark for Odia (122+ downloads).
@@ -195,7 +195,7 @@ Curated list of all AI related resources in Odia Language.
 - [Odia Sentiment Dataset](https://huggingface.co/datasets/Baps24/odia-sentiment-dataset) : Curated Odia sentiment analysis dataset for training and evaluation.
 - [SampurNER Odia IndicBERTv2](https://huggingface.co/prachuryyaIITG/SampurNER_Odia_IndicBERTv2) : Named Entity Recognition model for Odia built on IndicBERTv2 (MIT license).
 - [odia_news_classification](https://huggingface.co/datasets/mlexplorer008/odia_news_classification) : Odia news classification dataset with labeled categories (136+ downloads, MIT license).
-- [Yama](https://huggingface.co/arunp0/yama-indic) : Zero-shot text classifier (XLM-RoBERTa-large, 586M parameters) for 11 Indian languages, Hinglish and English, including Odia. Labels and questions are written in English at inference time, and the v3 training data adds 2,324 real Odia text snippets from Sangraha (Apache-2.0).
+- [Yama](https://huggingface.co/LatentAILabs/yama-indic) : Zero-shot text classifier (XLM-RoBERTa-large, 586M parameters) for 11 Indian languages, Hinglish and English, including Odia. Labels and questions are written in English at inference time, and the v3 training data adds 2,324 real Odia text snippets from Sangraha (Apache-2.0).
 - [Chitragupta PII Indic](https://huggingface.co/arunp0/chitragupta-pii-indic) : Personal-data (PII) detection and redaction model (XLM-RoBERTa-large, about 560M parameters, plus a rule layer) for 11 Indian languages, Hinglish and English, including Odia. It tags IDs such as Aadhaar, PAN and UPI, along with phone numbers, addresses and names, and reports 0.940 exact-span F1 on its synthetic Odia test texts (Apache-2.0).
 
 ### NLP Libraries / Tools
@@ -220,7 +220,7 @@ Curated list of all AI related resources in Odia Language.
 - [odia_large_wav2vec2](https://huggingface.co/Harveenchadha/odia_large_wav2vec2) : Large Wav2Vec2 model for Odia ASR (33+ downloads, Apache-2.0).
 - [whisper-odia-medium](https://huggingface.co/DevOG/whisper-odia-medium) : Whisper medium model for Odia speech recognition.
 - [whisper-small-odia](https://huggingface.co/wisnu007/whisper-small-odia) : Whisper small model fine-tuned for Odia ASR.
-- [Vaani-FastConformer-Odia](https://huggingface.co/ARTPARK-IISc/Vaani-FastConformer-Odia) : NVIDIA FastConformer model trained on Vaani project Odia speech data for high-performance ASR (Apache-2.0, arXiv:2603.28714).
+- [Vaani-FastConformer-Odia](https://huggingface.co/ARTPARK-IISc/Vaani-FastConformer-Odia) : NVIDIA FastConformer model trained on Vaani project Odia speech data for high-performance ASR (MIT, arXiv:2603.28714).
 - [odia-asr](https://huggingface.co/shantipriya/odia-asr) : ai4bharat/indic-conformer-600m-multilingual fine-tuned on MUCS 2021 Odia speech (OpenSLR-103).
 - [SraVaani-1.0](https://huggingface.co/ARTPARK-IISc/SraVaani-1.0) : Multilingual ASR model from ARTPARK-IISc trained on Vaani data, covering Odia and 13 other languages (MIT, gated).
 - [OpenFlow Odia ASR int8](https://huggingface.co/sachinmallick/openflow-odia-asr-int8) : AI4Bharat's Odia IndicConformer (CTC head, about 120M parameters) as an ONNX model with its MatMul/Gemm weights quantized to int8 (197 MB, against 493 MB for the fp32 source). It is the Odia speech-to-text model in the OpenFlow dictation app (CC-BY-4.0).
