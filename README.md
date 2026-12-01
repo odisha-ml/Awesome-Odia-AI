@@ -156,7 +156,7 @@ Curated list of all AI related resources in Odia Language.
 - [indic-gsm8k](https://huggingface.co/datasets/ai4bharat/indic-gsm8k) : GSM8K, 1,319 math word problems with solutions, translated into 14 Indian languages, including Odia, by an LLM pipeline with automatic checks. Humans reviewed part of the translations (Apache-2.0).
 - [indic-alpaca-eval](https://huggingface.co/datasets/ai4bharat/indic-alpaca-eval) : AlpacaEval, 805 instructions, translated into 14 Indian languages, including Odia, by an LLM pipeline with automatic checks. Humans reviewed part of the translations (CC-BY-NC-4.0).
 - [indic-arena-hard-v2](https://huggingface.co/datasets/ai4bharat/indic-arena-hard-v2) : Arena-Hard-Auto v2.0, 504 English prompts, translated into 14 Indian languages, including Odia, by an LLM pipeline with automatic checks. Humans reviewed part of the translations (Apache-2.0).
-- [IndicMSMARCO](https://huggingface.co/datasets/ai4bharat/IndicMSMARCO) : Passage-retrieval benchmark from the MS MARCO development set in 13 Indian languages, including Odia. The `or` config has about 1,000 query and passage pairs (MIT).
+- [IndicMSMARCO](https://huggingface.co/datasets/ai4bharat/IndicMSMARCO) : Passage-retrieval benchmark from the MS MARCO development set in 13 Indian languages, including Odia. The `or` config has about 1,000 query and passage pairs (MIT card; MS MARCO source is for non-commercial research only).
 
 ### Text Dataset
 
@@ -246,7 +246,7 @@ Curated list of all AI related resources in Odia Language.
 - [Indic Tiny TTS: Odia](https://huggingface.co/sulabhkatiyar/indic-tiny-tts-odia) : 22.5M-parameter Odia text-to-speech model with female and male voices trained on AI4Bharat Rasa Odia speakers; runs on CPU with PyTorch or ONNX (CC-BY-4.0).
 - [bolo-mms-tts-odia](https://huggingface.co/codebucketsolutions/bolo-mms-tts-odia) : Odia text-to-speech voice (Meta MMS VITS, ONNX) converted for the bolo / sherpa-onnx speech server from [mms-tts-ory](https://huggingface.co/facebook/mms-tts-ory) (CC-BY-NC-4.0). [[code](https://github.com/cB-Sigma/bolo-speech)]
 - [Indic-Speak](https://huggingface.co/bodhan-ai/indic-speak) : Text-to-speech model for English and 22 Indian languages by Bodhan AI and AI4Bharat. Odia is in the production tier of 13 languages (Indic Open Model License v1.0, gated).
-- [IndicF5](https://huggingface.co/ai4bharat/IndicF5) : Text-to-speech model for 11 Indian languages, including Odia, trained on 1417 hours of speech. Its card now recommends Indic-Speak instead (MIT, gated).
+- [IndicF5](https://huggingface.co/ai4bharat/IndicF5) : Text-to-speech model for 11 Indian languages, including Odia, trained on 1417 hours of speech. Its card recommends Indic-Speak instead (MIT, gated).
 
 ### Speech Dataset
 - [IIT Madras IndicTTS](https://web.archive.org/web/20211031184427/https://www.iitm.ac.in/donlab/tts/index.php) : The Indic TTS project develops the text-to-speech (TTS) synthesis system for Indian languages including Odia.
@@ -290,7 +290,7 @@ Curated list of all AI related resources in Odia Language.
 - [Odia Image Captioning Dataset](https://www.futurebeeai.com/dataset/multi-modal-dataset/odia-image-caption-dataset) : FutureBeeAI multimodal dataset of diverse images with Odia captions and rich metadata.
 - [odia-llava-dataset](https://huggingface.co/datasets/sam2ai/odia-llava-dataset) : Hugging Face dataset of Odia instruction-style image-text pairs suitable for training LLaVA-style multimodal Odia models.
 - [paligemma_odia_3b_v1.0](https://huggingface.co/sam2ai/paligemma_odia_3b_v1.0) : PaliGemma 3B vision-language model fine-tuned for Odia image understanding and captioning.
-- [OVQA](https://huggingface.co/datasets/odiagenmllm/odia_vqa_en_odi_set) : Odia visual question answering dataset of 6,149 Visual Genome images with English question-answer pairs translated into Odia by hand (CC-BY-NC-SA-4.0, gated). [[paper](https://aclanthology.org/2025.indonlp-1.7/)]
+- [OVQA](https://huggingface.co/datasets/odiagenmllm/odia_vqa_en_odi_set) : Odia visual question answering dataset. The paper "OVQA: A Dataset for Visual Question Answering and Multimodal Research in Odia Language" describes 6,149 Visual Genome images with English question-answer pairs translated into Odia by hand (CC-BY-NC-SA-4.0, gated). [[paper](https://aclanthology.org/2025.indonlp-1.7/)]
 
 ## Applications
 - [Odia Lingua Chatbot](https://github.com/HimanshuMohanty-Git24/Odia_Lingua) : AI-powered Odia language chatbot built with Groq API, Odia TTS (MMS-TTS-ory), and Google Search integration.
