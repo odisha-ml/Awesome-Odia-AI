@@ -185,7 +185,7 @@ Curated list of all AI related resources in Odia Language.
 
 #### Dialect Detection corpus
 - [Odia-Santali Dialect Detection Corpus](https://github.com/shantipriyap/Odia-Santali-Dialect-Detection-Dataset/) : This corpus contains text data of Odia and Santali written in Odia script. 
-- [INDIC DIALECT](https://arxiv.org/abs/2601.10388) : Paper on a human-curated parallel corpus of 13k sentence pairs in 11 dialects of Hindi and Odia, with dialect classification, multiple-choice and translation tasks. The paper says the authors plan to release the data as open source, and no data link is verified yet as of 2 Dec 2026.
+- [INDIC DIALECT](https://arxiv.org/abs/2601.10388) : Paper on a human-curated parallel corpus of 13k sentence pairs in 11 dialects of Hindi and Odia, with dialect classification, multiple-choice and translation tasks. The authors plan to release the data; no data link was found as of 2 Dec 2026.
 
 ### Text Classification
 - [Odia News Article Classification](https://www.kaggle.com/datasets/disisbig/odia-news-dataset) : This dataset contains approxmately 19,000 news article headlines collected from Odia news websites. The labeled dataset is splitted into training and testset suitable for supervised text classification. 
