@@ -247,7 +247,6 @@ Curated list of all AI related resources in Odia Language.
 - [bolo-mms-tts-odia](https://huggingface.co/codebucketsolutions/bolo-mms-tts-odia) : Odia text-to-speech voice (Meta MMS VITS, ONNX) converted for the bolo / sherpa-onnx speech server from [mms-tts-ory](https://huggingface.co/facebook/mms-tts-ory) (CC-BY-NC-4.0). [[code](https://github.com/cB-Sigma/bolo-speech)]
 - [Indic-Speak](https://huggingface.co/bodhan-ai/indic-speak) : Text-to-speech model for English and 22 Indian languages by Bodhan AI and AI4Bharat. Odia is in the production tier of 13 languages (Indic Open Model License v1.0, gated).
 - [IndicF5](https://huggingface.co/ai4bharat/IndicF5) : Text-to-speech model for 11 Indian languages, including Odia, trained on 1417 hours of speech. Its card recommends Indic-Speak instead (MIT, gated).
-- [IndicTTS-Odia-xrt](https://huggingface.co/XformAI-india/IndicTTS-Odia-xrt) : Quantised packs (16-bit down to 3-bit) of AI4Bharat Indic-TTS Odia (FastPitch and HiFi-GAN, two speakers) (MIT wrapper; weights under the base model's MIT License).
 
 ### Speech Dataset
 - [IIT Madras IndicTTS](https://web.archive.org/web/20211031184427/https://www.iitm.ac.in/donlab/tts/index.php) : The Indic TTS project develops the text-to-speech (TTS) synthesis system for Indian languages including Odia.
