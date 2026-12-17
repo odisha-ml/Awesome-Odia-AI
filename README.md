@@ -133,6 +133,7 @@ Curated list of all AI related resources in Odia Language.
 - [qwen35_0.8b_odia_gguf](https://huggingface.co/TinyOlive/qwen35_0.8b_odia_gguf) : Qwen 3.5 0.8B lightweight GGUF model for Odia.
 - [dhee-nxtgen-qwen3-odia-v2](https://huggingface.co/dheeyantra/dhee-nxtgen-qwen3-odia-v2) : Qwen3-based Odia instruction-tuned model for conversational AI (Apache-2.0).
 - [OdiaSLM-100M-Instruct](https://huggingface.co/arunjmisra2273/OdiaSLM-100M-Instruct) : Instruction-tuned conversational version of OdiaSLM-100M-Base by Arun Misra (OdiaSLM Non-Commercial Research & Educational License v1.0; commercial licensing from the author). [[paper](https://doi.org/10.5281/zenodo.24167433)] [[code](https://github.com/arunjmisra2273/OdiaSLM)]
+- [Patra-4B](https://huggingface.co/Maheswar01/patra-4b) : LoRA adapter on Qwen3.5-4B that answers questions about Odisha government notices in Odia, copies each number, date and rupee amount as the notice writes it, and says that the information is not in the document when the notice does not hold it (Apache-2.0). [[code](https://github.com/Maheswar-Sah00/patra)]
 
 
 ### Benchmarking Set
@@ -248,6 +249,7 @@ Curated list of all AI related resources in Odia Language.
 - [bolo-mms-tts-odia](https://huggingface.co/codebucketsolutions/bolo-mms-tts-odia) : Odia text-to-speech voice (Meta MMS VITS, ONNX) converted for the bolo / sherpa-onnx speech server from [mms-tts-ory](https://huggingface.co/facebook/mms-tts-ory) (CC-BY-NC-4.0). [[code](https://github.com/cB-Sigma/bolo-speech)]
 - [Indic-Speak](https://huggingface.co/bodhan-ai/indic-speak) : Text-to-speech model for English and 22 Indian languages by Bodhan AI and AI4Bharat. Odia is in the production tier of 13 languages (Indic Open Model License v1.0, gated).
 - [IndicF5](https://huggingface.co/ai4bharat/IndicF5) : Text-to-speech model for 11 Indian languages, including Odia, trained on 1417 hours of speech. Its card recommends Indic-Speak instead (MIT, gated).
+- [Qwen3-TTS-12Hz-1.7B-Base-Odia](https://huggingface.co/folabs/Qwen3-TTS-12Hz-1.7B-Base-Odia) : Qwen3-TTS-12Hz-1.7B-Base fine-tuned to speak Odia with voice cloning, trained on 48.1 hours of IndicVoices-R Odia speech from 399 speakers. The input text must first be rewritten in Devanagari letters with the included `odia_text.py`. The model card calls it a first version: 98.7% of test clips are heard as Odia, but the word error is 56.1%, against 43.2% for the base model (Apache-2.0).
 
 ### Speech Dataset
 - [IIT Madras IndicTTS](https://web.archive.org/web/20211031184427/https://www.iitm.ac.in/donlab/tts/index.php) : The Indic TTS project develops the text-to-speech (TTS) synthesis system for Indian languages including Odia.
@@ -285,6 +287,7 @@ Curated list of all AI related resources in Odia Language.
 - [odia_ocr_benchmark_data](https://huggingface.co/datasets/OdiaGenAIOCR/odia_ocr_benchmark_data) : Standardized Odia OCR evaluation benchmark dataset (CC-BY-4.0).
 - [OdiaGenAIOCR synthetic_data](https://huggingface.co/datasets/OdiaGenAIOCR/synthetic_data) : Synthetic Odia text images paired with Unicode transcriptions for OCR training (CC-BY-NC-SA-4.0, gated).
 - [ori_hist](https://github.com/tesseract-ocr/tessdata_contrib/tree/main/ori_hist) : Tesseract 5 model fine-tuned for Odia text in 19th- and early 20th-century letterpress print. Its README tests it on one 1875 Odia Bible scan and on two rendered-text images (Apache-2.0). [[training code](https://github.com/ofdn/tesseract-training-odia)]
+- [odia-ocr (mok73125)](https://github.com/mok73125/odia-ocr) : Tesseract 5 line-recognition model for old letterpress Odia, fine-tuned from the tessdata_best `ori` model on 200 lines of the 1957 Cuttack printing of Artha Koili. The README reports 9.3% character error on 48 held-out lines of the same book, measured against reference text that AI agents settled and no Odia reader checked, and calls the output draft quality (Apache-2.0).
 
 ### Multimodal
 - [Odia Visual Genome (OVG)](https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-5979) : Multimodal English-Odia dataset of Visual Genome image-caption pairs.
@@ -299,6 +302,7 @@ Curated list of all AI related resources in Odia Language.
 - [Arogya Mitra](https://github.com/Debashree-35/Arogya-Mitra) : Multilingual (Odia, Hindi, English) health-guidance assistant for rural India (Odisha pilot) with emergency detection and a government hospital finder; general guidance only, not diagnosis (MIT).
 - [SWASTH AI](https://github.com/AsutoshMishra-Engineer/SWASTH-AI-) : Bilingual Odia–English voice health-information and triage web app for rural Odisha using RAG over WHO and Ministry of Health guidance, with Odia TTS; hackathon demo (SIH25049) (MIT).
 - [odia-tts](https://github.com/Bikasmahanta/odia-tts) : Offline Odia text-to-speech web app and CLI built on Indic Tiny TTS Odia, with optional Sarvam Bulbul and ElevenLabs cloud modes, v1.0.0 (code MIT; weights CC-BY-4.0).
+- [Phrouros](https://github.com/alienx5499/Phrouros) : Odia-first web app that checks a suspicious SMS, WhatsApp message or call recording for older people in Odisha, names the scam, and gives the steps for the first hour after a payment, with a complaint packet for the national cybercrime portal. Odia is the default language, and call transcription does not support Odia speech yet (MIT). [[web](https://phrouros.0xprabal.com)]
 
 ## Events
 - Global Conference: [ICON 2024](https://au-kbc.org/icon2024/) | [WAT 2025](https://ufal.mff.cuni.cz/wat2025english-indicmultimodaltranslation) | [Odisha AI Summit 2025 & Conference 2024](https://web.archive.org/web/20260118124934/https://odishaaisummit.org/) | [2023 Pt 2](https://www.youtube.com/live/KZB9bfKkLgM?si=3i9eY22xT-1yZTD8) [2023 Pt 1](https://www.youtube.com/live/GPkWL-9akQc?si=uh0Ay0SKEVlRnX3U) | [2022](https://www.youtube.com/live/MPrU-3s8ccw?si=gxbOFyfI3j3g8UsH) | [2021](https://www.youtube.com/live/iX59_YJzINs?si=TiZmMMeB6Hy28JcZ) | [2020](https://www.youtube.com/live/PF5DScCr5SI?si=znfuwHbrIgHSzgnO)
