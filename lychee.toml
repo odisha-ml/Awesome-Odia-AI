@@ -1,0 +1,29 @@
+# Lychee configuration for Awesome-Odia-AI
+# Docs: https://lychee.cli.rs/
+
+no_progress = true
+max_retries = 3
+retry_wait_time = 2
+timeout = 20
+
+# Cache results across local runs (ignored in git via .gitignore)
+cache = true
+max_cache_age = "1d"
+
+# Treat rate limiting (429) as alive, matching .markdown-link-check.json policy
+accept = [200, 206, 429]
+
+# Exclude domains that reliably block or time out on automated link checkers
+exclude = [
+  # Carried over from .markdown-link-check.json
+  "^https://indiaai\\.gov\\.in",
+  "^https?://tdil-dc\\.in",
+  "^https://egazette\\.odisha\\.gov\\.in",
+  "^https://oscar-corpus\\.com(/|$)",
+  # Returns 503 to automated HTTP clients (bot protection)
+  "^https://link\\.springer\\.com/",
+  # Times out on automated requests
+  "^https://www\\.iitm\\.ac\\.in/donlab/",
+  # Wayback Machine aggressively rate-limits (429) automated checkers
+  "^https://web\\.archive\\.org/",
+]
