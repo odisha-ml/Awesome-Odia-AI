@@ -1,0 +1,24 @@
+# Lychee configuration for Awesome-Odia-AI
+# Docs: https://lychee.cli.rs/
+
+no_progress = true
+max_retries = 3
+retry_wait_time = 2
+timeout = 20
+
+# Cache results across local runs (ignored in git via .gitignore)
+cache = true
+max_cache_age = "1d"
+
+# Exclude domains that reliably block or time out on automated link checkers
+exclude = [
+  # Returns 503 to automated HTTP clients (bot protection)
+  "^https://link\\.springer\\.com/",
+  # Returns 403 to automated HTTP clients (Cloudflare / bot protection)
+  "^https://oscar-corpus\\.com/",
+  # Indian government / academic servers that frequently drop or time out on automated requests
+  "^http://tdil-dc\\.in/",
+  "^https://www\\.iitm\\.ac\\.in/donlab/",
+  # Wayback Machine aggressively rate-limits (429) automated checkers / CI runners
+  "^https://web\\.archive\\.org/",
+]
